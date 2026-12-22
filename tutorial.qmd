@@ -1,141 +1,220 @@
 ## Installation instructions
 
-* Python 3.11 works
-* Python 3.14 should work
+* Recent Python 3 versions should work
 * The latest R version should work
 
 ::: {.content-visible when-format="revealjs"}
 ## Installation instructions
 :::
 
-It is highly recommended to use an environment for Python.
+* OpenCode: choose between
+  1. Desktop app (use this if the other things are unfamiliar to you)
+  2. Terminal UI (TUI)
+  3. Commandline Interface (CLI, `opencode` command)
+  4. Visual Studio Code Extension for OpenCode
 
-Choose between
+## Option 1: OpenCode Desktop App
 
-* conda
-* python virtual environment
+### UiO users
 
-## Installation using conda
+* Mac: Managed Software Center
+* Windows: Company Portal/Firmaportalen
 
-```.bash
-conda create --name dsdays python=3.11
-conda activate dsdays
+### Non-UiO users, requires admin rights
+
+* Download the installer from [the official OpenCode page](https://opencode.ai/docs/#desktop):
+  * **Mac:** choose Apple silicon or Intel.
+  * **Windows:** normally choose x64; choose ARM64 only for an ARM-based PC.
+
+## Option 2 and 3: OpenCode Terminal UI (TUI) and CLI
+
+### Requires admin rights
+
+* Follow instructions at [https://opencode.ai/terminal](https://opencode.ai/terminal)
+
+## Option 4: Visual Studio Code
+
+* Requires the OpenCode CLI installed (Option 2/3)
+* Install the opencode VS Code Extension
+  * [https://open-code.ai/en/docs/ide](https://open-code.ai/en/docs/ide)
+
+
+## Configuring OpenCode
+
+The following applies to all OpenCode installations
+(desktop app, TUI, CLI or VS Code extension).
+
+### Mac
+
+The final location should be:
+
+```bash
+~/.config/opencode/opencode.json
 ```
 
-## Installation using python virtual env 
+1. Open Finder.
+2. Press **Cmd+Shift+G**.
+3. Enter `~/.config`.
+4. Create an `opencode` folder if necessary.
+5. Create a file called `opencode.json` into it, see below for its content.
 
-```.bash
-python -m venv /path/to/workshop_folder
-source /path/to/workshop_folder
+::: {.content-visible when-format="revealjs"}
+## Configuring OpenCode
+:::
+
+### Windows
+
+The final location should be:
+
+```bash
+%USERPROFILE%\.config\opencode\opencode.json
 ```
 
-## Visual Studio Code
+1. Open File Explorer.
+2. Enter `%USERPROFILE%` in the address bar.
+3. Create a `.config` folder, then an `opencode` folder inside it.
+4. Create a file called `opencode.json` into it, see below for its content.
 
-* Install the extension "Roo Code" (*not* "Nightly")
-  * <https://docs.roocode.com>
 
+**Keep the filename exactly `opencode.json`, not `opencode.json.txt`.** 
 
-::: {.content-visible when-format="revealjs"}
-## Visual Studio Code 
+::: {.callout-important}
+Do **NOT** add the actual API key in the file! 
+The file only tells OpenCode the name of the environment variable to look for.
 :::
 
+* Use this configuration with two yellow models:
 
-### Connecting to an LLM
+```.json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "uio-gpt-yellow": {
+      "name": "UiO GPT — yellow",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://gpt.uio.no/api/v1"
+      },
+      "models": {
+        "kimi-k2-6": {
+          "name": "UiO — Kimi K2.6",
+          "modelID": "moonshotai/Kimi-K2.6"
+        },
+        "gpt-6-1-sol": {
+          "name": "UiO — GPT 6.1 Sol",
+          "modelID": "gpt-6.1-sol",
+          "package": "@opencode/ai/providers/openai-compatible/responses"
+        }
+      }
+    }
+  },
+  "model": "uio-gpt-yellow/gpt-6.1-sol"
+}
+```
 
-* We will provide one
-* Feel free to use your own subscription instead
-  * Claude, Claude Sonnet 4.5 is recoomended by Roo Code
-  * Open AI, GPT-5 Codex should be OK
-  * Google, Gemini 3 Pro is best but 3 Flash should be fine too
+## Connecting to the GPT UiO API
 
-See docs.roocode.com/providers/ for instructions
+### Find your API keys
+
+* Log in to gpt.uio.no
+  * Open a new chat if needed
+  * Click on your username
+  * Click on 'My API keys'
+  * Create key for yellow data
+  * Keys for red data and green data are optional
+
+![](img/gptuio1.png)
+
+<!-- 
+### Environment variables
+
+#### Mac
+
+* Add the following to `~/.zshrc` (or `~/.bash_profile` if you use bash)
+  * The API key for red data is optional
+
+
+```.bash
+export GPT_UIO_YELLOW_KEY=yellow_API_key_xxxyour-own-keyxxx
+export GPT_UIO_RED_KEY=red_API_key_xxxyour-own-keyxxx
+```
 
 ::: {.content-visible when-format="revealjs"}
-## Visual Studio Code
+## Connecting to the GPT UiO API
+
+### Environment variables
 :::
 
-### Connecting to UiO's Azure API to models
+#### Windows
 
-* Click on the Roo Code icon (the Kangeroo) in the left sidebar
-* Choose "use another provider"
-<!-- * Open Roo Code Settings (Click the gear icon in the Roo Code panel) -->
-* Select Provider: Choose "OpenAI Compatible"
-* Use the Base URL and API Key provided
-* Model: Type `dsdays26` in the search box, click on "Use custom: dsdays26"
-* Select "Use Azure"
-* Click "Get Started"
+* System settings -> 'Edit environment variables for your account'
+  ('miljøvariabler')
+* Add `GPT_UIO_YELLOW_KEY` with as value your API key: `yellow_API_key_xxxyour-own-keyxxx`
+* Optionally add `GPT_UIO_RED_KEY` also
+* Log out and log back in to have the change take effect.
+
+The same can be done running this command in PowerShell:
+
+```powershell
+setx GPT_UIO_YELLOW_KEY "yellow_API_key_xxxyour"
+```
+
+After logging out and in, use this command to see whether the variable is now set:
+
+```powershell
+echo $env:GPT_UIO_YELLOW_KEY
+```
+-->
 
 ::: {.content-visible when-format="revealjs"}
-## Visual Studio Code
+## Connecting to the GPT UiO API
 :::
 
-### Connecting to UiO's Azure API to models
+### Connect to UiO GPT
 
-* Test the setup:
-  * Under the message box, choose "Ask"
-  * Type "Just saying Hi"
-  * You should see "Task Completed"
+1. Start a new session in OpenCode Desktop.
+2. Type **`/connect`** and select the matching command.
+3. Choose **UiO GPT — yellow**.
+4. Paste your own UiO yellow API key and complete the connection.
+5. Select GPT-6.1-Sol (or Kimi-K2.6) and send a test message.
 
-::: {.content-visible when-format="revealjs"}
-## Visual Studio Code
-:::
 
-Roo Code will ask for permission to create a new file.
+## Which models do we use
 
-### Which model do we use
+* GPT-6.1 Sol and/or Kimi-K2.6, because they are fast,
+  and more than good enough for this workshop
+* If we have time, we may try other models
 
-* GPT-4.1, because it is fast (and cheap), and more than good enough for this workshop
-* If we have time, we may try a more advanced model
 
-### Working directory
+## Exploring OpenCode
 
-* Choose a folder to work and open VS Code there (or use "File" --> "Open Folder")
-
-## Our first task - Chatbot
-
-Go to gpt.uio.no, select GPT 5 and ask the following question
+* Create a new project, choose an empty folder on your laptop you create for this workshop
+* Ask:
 
 > Write a Python program that casts a die 1000 times and determines the frequency of sixes
 
-Copy the program into VS Code and run it
-
-* through the terminal (built-in or external)
-* through VS Code 
-* remember to activate the environment you set up
-
-## Our first task - Roo code
-
-* Under the message box, choose "Code"
-
-Ask:
-
-> Write a Python program that casts a die 1000 times and determines the frequency of sixes
-
-Roo Code will ask for permission to create a new file.
-
-
-Then ask Roo Code to run it for you.
+Then ask OpenCode to run it for you.
 
 ::: {.content-visible when-format="revealjs"}
-## Our first task - Roo code
+## Getting started
 :::
 
-Now select "Ask" persona and ask:
+Now ask:
 
 > What is the expected frequency?
 
-
-## Optional: put the folder under version control
-
-* Add and commit the script file
-
 ## Another task
 
-* Select "Code" persona again and ask:
-
 > Change the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts.
+> Run the program
 
-* Give Roo Code the permissions it needs
+## Let's get more ambitious
+
+> Create an interactive html page that allows me to choose between 1-5 dice and 
+> shows the distribution of the sum of 1000 dice throws
+
+* Optional: ask for more dice, and a slider to select the number of throws
+
 
 ## Let's get some data
 
@@ -175,4 +254,16 @@ We will be using
 * Need a datafile? Try Kaggle
   * [https://www.kaggle.com/datasets?sort=votes&fileType=csv](https://www.kaggle.com/datasets?sort=votes&fileType=csv)
 
+## Things to try
 
+* Give OpenCode your CV
+  * Have it find (and add) any missing papers
+  * Create a webpage for you with interactive elements
+
+## Other things to try
+
+* Have OpenCode help you to add other models from GPT UiO
+  * For example GPT 6 Luna and GPT 6.1 Terra
+  * Or GLM-5.3, a better openwieght model than Kimi-K2.6, but without vision modality,
+    meaning it cannot process images (or check the graphs it creates)
+  * Or a model for red data if you could use that, selecting GLM 5.3 is recommended

@@ -1,7 +1,7 @@
 ---
 title: "LLM-powered Programming and Data Analysis"
 subtitle: "Lex Nederbragt"
-date: 2026-01-06
+date: 2027-01-06
 date-format: long
 lang: en
 format:
@@ -19,7 +19,7 @@ format:
 
 ## Lex Nederbragt
 
-- Associate Teaching professor, Dept. of Biosciences
+- Teaching professor, Dept. of Biosciences
 - Topics: Programming, Bioinformatics, Pedagogy
 - Teaching
   - BIOS1101 - Introduction to computational models for Biosciences
@@ -33,49 +33,38 @@ format:
 * Run that code
 * Analyze (data)files
 
-::: {.fragment}
-### But
-
-* Not with UiO approved tools
-* Subscription
-:::
 
 ## Tools that can do this
 
-* Cursor
-* Claude Code
-* Open AI Codex
-* Google Gemini CLI
+* Claude Desktop/Claude Code from Anthropic
+* Codex CL/Chat GPT Desktop from OpenAI
+* Gemini Desktop/Antigravity from Google
+* Cursor, now Grok Build
 * ...
 
 ::: {.fragment}
 ### This workshop
 
-* Something a bit different
+* OpenCode, open source software
 :::
 
 ## About this workshop
 
-### Connect an IDE through an API to an LLM to produce and run code
- 
-* IDE: Integrated Development Environment
-* API: Application Programming interface
-  * let's you 'talk' to a website/program/service
-* LLM: Large Language Model (e.g. chatbot)
+### Connect OpenCode GPT UiO API
 
-
-## About this workshop
-
-### Connect an IDE through an API to an LLM to produce and run code
- 
-* IDE: Visual Studio Code from Microsoft
-* API: UiO's Azure API to models
-* LLM: OpenAI's GPT models
+* OpenCode
+  * Desktop app
+  * Terminal UI (TUI)
+  * Commandline Interface (CLI, `opencode` command)
+  * opencode VS Code Extension
 
 ## About this workshop
 
 The goals
 
+* Work wih OpenCode with models made available through the GPT UiO API
+* chat, manage files and folders, run data analysis workflows
+* Create 'Artifacts'
 * Use an LLM connected through Visual Studio Code to write computer code and execute it
 * Know the benefits of efficiently prompting the LLM, and the iterative process to obtain a functioning program
 * Discuss ethical and practical considerations when using LLM-based tools in scientific research
@@ -84,7 +73,7 @@ The goals
 
 ### Programming language
 
-* Instructor will use Python
+* Instructor knows Python
 * Should be OK to use any other language that is installed on your laptop
 * More common languagues will probaby work better
 
@@ -104,7 +93,8 @@ The goals
 ## Why use this setup?
 
 * Yellow data
-* Latest models, often available earlier than through gpt.uio.no
+* Open source
+* Very similar to working with commercial apps
 
 ## Ethical considerations
 
@@ -116,12 +106,10 @@ The goals
 
 :::
 
-## How to get access to UiO's Azure resources
+## How to get access to UiO's LLM resources
 
-* <https://www-int.uio.no/tjenester/it/ki/gpt-uio/bestill-api/api.html>
-* Setup fee: 800 kr
-* Takes a few working days to set up
-* Billing starts when usage > 500 NOK (per month? per year?)
+FIXME
+
 
 ## Local models?
 
@@ -129,12 +117,10 @@ The goals
 * Recommend using Ollama and the biggest model optimized for coding
   that your machine can handle
   * ollama.com
-  * docs.roocode.com/providers/ollama
-* Soon: API access to local models provided by UiO/NTNU
 
 ## Evaluation
 
 
-![](Evaluation-QR.png){fig-align="center"}
+![](DSDays27-evaluation-QRcode.png){fig-align="center"}
 
-### [https://nettskjema.no/a/dsdays2026](https://nettskjema.no/a/dsdays2026)
+### [https://nettskjema.no/a/684660](https://nettskjema.no/a/684660)

@@ -2,14 +2,14 @@ project:
   type: website
 
 website:
-  title: "DSDays 2026: LLM-powered Programming and Data Analysis"
+  title: "DSDays 2027: LLM-powered Programming and Data Analysis"
   sidebar:
     contents:
       - href: index.qmd
         text: Home
       - href: pre-workshop.qmd
         text: Pre-workshop instructions
-      - href: DSC_Days_2026_LLM_code.qmd
+      - href: DS_Days_2027_LLM_code.qmd
         text: "Slides"
         target: _blank
       - href: tutorial.qmd
@@ -20,5 +20,5 @@ format:
     theme:
       - cosmo
       - brand
-    css: styles.css
+    css: custom.css
     toc: true
