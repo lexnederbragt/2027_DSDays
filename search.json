@@ -1,227 +1,227 @@
 [
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#lex-nederbragt",
-    "href": "DSC_Days_2026_LLM_code.html#lex-nederbragt",
+    "objectID": "pre-workshop.html",
+    "href": "pre-workshop.html",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "",
+    "text": "From the prerequisities for this workshop:\n\nExperience with Python programming or a similar programming language.\nExperience with using Visual Studio Code for working with code.\nA laptop with administrator access.\n\nThis means that at a minimum, before coming to the workshop, you should have\n\ninstalled Visual Studio Code on your laptop\nhave administrator rights, if necessary temporary for the duration of the workshop (ask your local IT folks)\ninstalled Python or a similar programming language (for example, R should be fine too)\n\nFurther notes:\n\nWe may at the end work with models that run locally on your laptop, for this a more recent laptop with a good GPU is preferred.\nKnowing the basics of version control is a benefit.\nKnowing the basics of LLMs and their usage is a benefit but not an absolute requirement.",
+    "crumbs": [
+      "Pre-workshop instructions"
+    ]
+  },
+  {
+    "objectID": "DS_Days_2027_LLM_code.html#lex-nederbragt",
+    "href": "DS_Days_2027_LLM_code.html#lex-nederbragt",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Lex Nederbragt",
-    "text": "Lex Nederbragt\n\nAssociate Teaching professor, Dept. of Biosciences\nTopics: Programming, Bioinformatics, Pedagogy\nTeaching\n\nBIOS1101 - Introduction to computational models for Biosciences\nOther bioinformatics courses\n\nInstructor for The Carpentries",
+    "text": "Lex Nederbragt\n\nTeaching professor, Dept. of Biosciences\nTopics: Programming, Bioinformatics, Pedagogy\nTeaching\n\nBIOS1101 - Introduction to computational models for Biosciences\nOther bioinformatics courses\n\nInstructor for The Carpentries",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#possibilities-with-llms",
-    "href": "DSC_Days_2026_LLM_code.html#possibilities-with-llms",
+    "objectID": "DS_Days_2027_LLM_code.html#possibilities-with-llms",
+    "href": "DS_Days_2027_LLM_code.html#possibilities-with-llms",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Possibilities with LLMs",
-    "text": "Possibilities with LLMs\n\nAsk for code\nRun that code\nAnalyze (data)files\n\n\nBut\n\nNot with UiO approved tools\nSubscription",
+    "text": "Possibilities with LLMs\n\nAsk for code\nRun that code\nAnalyze (data)files",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#tools-that-can-do-this",
-    "href": "DSC_Days_2026_LLM_code.html#tools-that-can-do-this",
+    "objectID": "DS_Days_2027_LLM_code.html#tools-that-can-do-this",
+    "href": "DS_Days_2027_LLM_code.html#tools-that-can-do-this",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Tools that can do this",
-    "text": "Tools that can do this\n\nCursor\nClaude Code\nOpen AI Codex\nGoogle Gemini CLI\n…\n\n\nThis workshop\n\nSomething a bit different",
+    "text": "Tools that can do this\n\nClaude Desktop/Claude Code from Anthropic\nCodex CL/Chat GPT Desktop from OpenAI\nGemini Desktop/Antigravity from Google\nCursor, now Grok Build\n…\n\n\nThis workshop\n\nOpenCode, open source software",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#about-this-workshop",
-    "href": "DSC_Days_2026_LLM_code.html#about-this-workshop",
+    "objectID": "DS_Days_2027_LLM_code.html#about-this-workshop",
+    "href": "DS_Days_2027_LLM_code.html#about-this-workshop",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "About this workshop",
-    "text": "About this workshop\nConnect an IDE through an API to an LLM to produce and run code\n\nIDE: Integrated Development Environment\nAPI: Application Programming interface\n\nlet’s you ‘talk’ to a website/program/service\n\nLLM: Large Language Model (e.g. chatbot)",
+    "text": "About this workshop\nConnect OpenCode GPT UiO API\n\nOpenCode\n\nDesktop app\nTerminal UI (TUI)\nCommandline Interface (CLI, opencode command)\nopencode VS Code Extension",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#about-this-workshop-1",
-    "href": "DSC_Days_2026_LLM_code.html#about-this-workshop-1",
+    "objectID": "DS_Days_2027_LLM_code.html#about-this-workshop-1",
+    "href": "DS_Days_2027_LLM_code.html#about-this-workshop-1",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "About this workshop",
-    "text": "About this workshop\nConnect an IDE through an API to an LLM to produce and run code\n\nIDE: Visual Studio Code from Microsoft\nAPI: UiO’s Azure API to models\nLLM: OpenAI’s GPT models",
+    "text": "About this workshop\nThe goals\n\nWork wih OpenCode with models made available through the GPT UiO API\nchat, manage files and folders, run data analysis workflows\nCreate ‘Artifacts’\nUse an LLM connected through Visual Studio Code to write computer code and execute it\nKnow the benefits of efficiently prompting the LLM, and the iterative process to obtain a functioning program\nDiscuss ethical and practical considerations when using LLM-based tools in scientific research",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#about-this-workshop-2",
-    "href": "DSC_Days_2026_LLM_code.html#about-this-workshop-2",
+    "objectID": "DS_Days_2027_LLM_code.html#about-this-workshop-2",
+    "href": "DS_Days_2027_LLM_code.html#about-this-workshop-2",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "About this workshop",
-    "text": "About this workshop\nThe goals\n\nUse an LLM connected through Visual Studio Code to write computer code and execute it\nKnow the benefits of efficiently prompting the LLM, and the iterative process to obtain a functioning program\nDiscuss ethical and practical considerations when using LLM-based tools in scientific research",
+    "text": "About this workshop\nProgramming language\n\nInstructor knows Python\nShould be OK to use any other language that is installed on your laptop\nMore common languagues will probaby work better",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#about-this-workshop-3",
-    "href": "DSC_Days_2026_LLM_code.html#about-this-workshop-3",
-    "title": "LLM-powered Programming and Data Analysis",
-    "section": "About this workshop",
-    "text": "About this workshop\nProgramming language\n\nInstructor will use Python\nShould be OK to use any other language that is installed on your laptop\nMore common languagues will probaby work better",
-    "crumbs": [
-      "Slides"
-    ]
-  },
-  {
-    "objectID": "DSC_Days_2026_LLM_code.html#caveats",
-    "href": "DSC_Days_2026_LLM_code.html#caveats",
+    "objectID": "DS_Days_2027_LLM_code.html#caveats",
+    "href": "DS_Days_2027_LLM_code.html#caveats",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Caveats",
-    "text": "Caveats\n\n\nInstallation may be problematic for some\nThe workshop may run smooth - or not",
+    "text": "Caveats\n\nInstallation may be problematic for some\nThe workshop may run smooth - or not",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#installation-instructions",
-    "href": "DSC_Days_2026_LLM_code.html#installation-instructions",
+    "objectID": "DS_Days_2027_LLM_code.html#installation-instructions",
+    "href": "DS_Days_2027_LLM_code.html#installation-instructions",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Installation instructions",
-    "text": "Installation instructions\n\nPython 3.11 works\nPython 3.14 should work\nThe latest R version should work",
+    "text": "Installation instructions\n\nRecent Python 3 versions should work\nThe latest R version should work",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#installation-instructions-1",
-    "href": "DSC_Days_2026_LLM_code.html#installation-instructions-1",
+    "objectID": "DS_Days_2027_LLM_code.html#installation-instructions-1",
+    "href": "DS_Days_2027_LLM_code.html#installation-instructions-1",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Installation instructions",
-    "text": "Installation instructions\nIt is highly recommended to use an environment for Python.\nChoose between\n\nconda\npython virtual environment",
+    "text": "Installation instructions\n\nOpenCode: choose between\n\nDesktop app (use this if the other things are unfamiliar to you)\nTerminal UI (TUI)\nCommandline Interface (CLI, opencode command)\nVisual Studio Code Extension for OpenCode",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#installation-using-conda",
-    "href": "DSC_Days_2026_LLM_code.html#installation-using-conda",
+    "objectID": "DS_Days_2027_LLM_code.html#option-1-opencode-desktop-app",
+    "href": "DS_Days_2027_LLM_code.html#option-1-opencode-desktop-app",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Installation using conda",
-    "text": "Installation using conda\nconda create --name dsdays python=3.11\nconda activate dsdays",
+    "section": "Option 1: OpenCode Desktop App",
+    "text": "Option 1: OpenCode Desktop App\nUiO users\n\nMac: Managed Software Center\nWindows: Company Portal/Firmaportalen\n\nNon-UiO users, requires admin rights\n\nDownload the installer from the official OpenCode page:\n\nMac: choose Apple silicon or Intel.\nWindows: normally choose x64; choose ARM64 only for an ARM-based PC.",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#installation-using-python-virtual-env",
-    "href": "DSC_Days_2026_LLM_code.html#installation-using-python-virtual-env",
+    "objectID": "DS_Days_2027_LLM_code.html#option-2-and-3-opencode-terminal-ui-tui-and-cli",
+    "href": "DS_Days_2027_LLM_code.html#option-2-and-3-opencode-terminal-ui-tui-and-cli",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Installation using python virtual env",
-    "text": "Installation using python virtual env\npython -m venv /path/to/workshop_folder\nsource /path/to/workshop_folder",
+    "section": "Option 2 and 3: OpenCode Terminal UI (TUI) and CLI",
+    "text": "Option 2 and 3: OpenCode Terminal UI (TUI) and CLI\nRequires admin rights\n\nFollow instructions at https://opencode.ai/terminal",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#visual-studio-code",
-    "href": "DSC_Days_2026_LLM_code.html#visual-studio-code",
+    "objectID": "DS_Days_2027_LLM_code.html#option-4-visual-studio-code",
+    "href": "DS_Days_2027_LLM_code.html#option-4-visual-studio-code",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\n\nInstall the extension “Roo Code” (not “Nightly”)\n\nhttps://docs.roocode.com",
+    "section": "Option 4: Visual Studio Code",
+    "text": "Option 4: Visual Studio Code\n\nRequires the OpenCode CLI installed (Option 2/3)\nInstall the opencode VS Code Extension\n\nhttps://open-code.ai/en/docs/ide",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#visual-studio-code-1",
-    "href": "DSC_Days_2026_LLM_code.html#visual-studio-code-1",
+    "objectID": "DS_Days_2027_LLM_code.html#configuring-opencode",
+    "href": "DS_Days_2027_LLM_code.html#configuring-opencode",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\nConnecting to an LLM\n\nWe will provide one\nFeel free to use your own subscription instead\n\nClaude, Claude Sonnet 4.5 is recoomended by Roo Code\nOpen AI, GPT-5 Codex should be OK\nGoogle, Gemini 3 Pro is best but 3 Flash should be fine too\n\n\nSee docs.roocode.com/providers/ for instructions",
+    "section": "Configuring OpenCode",
+    "text": "Configuring OpenCode\nThe following applies to all OpenCode installations (desktop app, TUI, CLI or VS Code extension).\nMac\nThe final location should be:\n~/.config/opencode/opencode.json\n\nOpen Finder.\nPress Cmd+Shift+G.\nEnter ~/.config.\nCreate an opencode folder if necessary.\nCreate a file called opencode.json into it, see below for its content.",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#visual-studio-code-2",
-    "href": "DSC_Days_2026_LLM_code.html#visual-studio-code-2",
+    "objectID": "DS_Days_2027_LLM_code.html#configuring-opencode-1",
+    "href": "DS_Days_2027_LLM_code.html#configuring-opencode-1",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\nConnecting to UiO’s Azure API to models\n\nClick on the Roo Code icon (the Kangeroo) in the left sidebar\nChoose “use another provider” \nSelect Provider: Choose “OpenAI Compatible”\nUse the Base URL and API Key provided\nModel: Type dsdays26 in the search box, click on “Use custom: dsdays26”\nSelect “Use Azure”\nClick “Get Started”",
+    "section": "Configuring OpenCode",
+    "text": "Configuring OpenCode\nWindows\nThe final location should be:\n%USERPROFILE%\\.config\\opencode\\opencode.json\n\nOpen File Explorer.\nEnter %USERPROFILE% in the address bar.\nCreate a .config folder, then an opencode folder inside it.\nCreate a file called opencode.json into it, see below for its content.\n\nKeep the filename exactly opencode.json, not opencode.json.txt.\n\n\n\n\n\n\nImportant\n\n\nDo NOT add the actual API key in the file! The file only tells OpenCode the name of the environment variable to look for.\n\n\n\n\nUse this configuration with two yellow models:\n\n{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"providers\": {\n    \"uio-gpt-yellow\": {\n      \"name\": \"UiO GPT — yellow\",\n      \"package\": \"@opencode/ai/providers/openai-compatible\",\n      \"settings\": {\n        \"baseURL\": \"https://gpt.uio.no/api/v1\"\n      },\n      \"models\": {\n        \"kimi-k2-6\": {\n          \"name\": \"UiO — Kimi K2.6\",\n          \"modelID\": \"moonshotai/Kimi-K2.6\"\n        },\n        \"gpt-6-1-sol\": {\n          \"name\": \"UiO — GPT 6.1 Sol\",\n          \"modelID\": \"gpt-6.1-sol\",\n          \"package\": \"@opencode/ai/providers/openai-compatible/responses\"\n        }\n      }\n    }\n  },\n  \"model\": \"uio-gpt-yellow/gpt-6.1-sol\"\n}",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#visual-studio-code-3",
-    "href": "DSC_Days_2026_LLM_code.html#visual-studio-code-3",
+    "objectID": "DS_Days_2027_LLM_code.html#connecting-to-the-gpt-uio-api",
+    "href": "DS_Days_2027_LLM_code.html#connecting-to-the-gpt-uio-api",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\nConnecting to UiO’s Azure API to models\n\nTest the setup:\n\nUnder the message box, choose “Ask”\nType “Just saying Hi”\nYou should see “Task Completed”",
+    "section": "Connecting to the GPT UiO API",
+    "text": "Connecting to the GPT UiO API\nFind your API keys\n\nLog in to gpt.uio.no\n\nOpen a new chat if needed\nClick on your username\nClick on ‘My API keys’\nCreate key for yellow data\nKeys for red data and green data are optional",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#visual-studio-code-4",
-    "href": "DSC_Days_2026_LLM_code.html#visual-studio-code-4",
+    "objectID": "DS_Days_2027_LLM_code.html#connecting-to-the-gpt-uio-api-1",
+    "href": "DS_Days_2027_LLM_code.html#connecting-to-the-gpt-uio-api-1",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\nRoo Code will ask for permission to create a new file.\nWhich model do we use\n\nGPT-4.1, because it is fast (and cheap), and more than good enough for this workshop\nIf we have time, we may try a more advanced model\n\nWorking directory\n\nChoose a folder to work and open VS Code there (or use “File” –&gt; “Open Folder”)",
+    "section": "Connecting to the GPT UiO API",
+    "text": "Connecting to the GPT UiO API\nConnect to UiO GPT\n\nStart a new session in OpenCode Desktop.\nType /connect and select the matching command.\nChoose UiO GPT — yellow.\nPaste your own UiO yellow API key and complete the connection.\nSelect GPT-6.1-Sol (or Kimi-K2.6) and send a test message.",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#our-first-task---chatbot",
-    "href": "DSC_Days_2026_LLM_code.html#our-first-task---chatbot",
+    "objectID": "DS_Days_2027_LLM_code.html#which-models-do-we-use",
+    "href": "DS_Days_2027_LLM_code.html#which-models-do-we-use",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Our first task - Chatbot",
-    "text": "Our first task - Chatbot\nGo to gpt.uio.no, select GPT 5 and ask the following question\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nCopy the program into VS Code and run it\n\nthrough the terminal (built-in or external)\nthrough VS Code\nremember to activate the environment you set up",
+    "section": "Which models do we use",
+    "text": "Which models do we use\n\nGPT-6.1 Sol and/or Kimi-K2.6, because they are fast, and more than good enough for this workshop\nIf we have time, we may try other models",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#our-first-task---roo-code",
-    "href": "DSC_Days_2026_LLM_code.html#our-first-task---roo-code",
+    "objectID": "DS_Days_2027_LLM_code.html#exploring-opencode",
+    "href": "DS_Days_2027_LLM_code.html#exploring-opencode",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Our first task - Roo code",
-    "text": "Our first task - Roo code\n\nUnder the message box, choose “Code”\n\nAsk:\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nRoo Code will ask for permission to create a new file.\nThen ask Roo Code to run it for you.",
+    "section": "Exploring OpenCode",
+    "text": "Exploring OpenCode\n\nCreate a new project, choose an empty folder on your laptop you create for this workshop\nAsk:\n\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nThen ask OpenCode to run it for you.",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#our-first-task---roo-code-1",
-    "href": "DSC_Days_2026_LLM_code.html#our-first-task---roo-code-1",
+    "objectID": "DS_Days_2027_LLM_code.html#getting-started",
+    "href": "DS_Days_2027_LLM_code.html#getting-started",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "Our first task - Roo code",
-    "text": "Our first task - Roo code\nNow select “Ask” persona and ask:\n\nWhat is the expected frequency?",
+    "section": "Getting started",
+    "text": "Getting started\nNow ask:\n\nWhat is the expected frequency?",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#optional-put-the-folder-under-version-control",
-    "href": "DSC_Days_2026_LLM_code.html#optional-put-the-folder-under-version-control",
-    "title": "LLM-powered Programming and Data Analysis",
-    "section": "Optional: put the folder under version control",
-    "text": "Optional: put the folder under version control\n\nAdd and commit the script file",
-    "crumbs": [
-      "Slides"
-    ]
-  },
-  {
-    "objectID": "DSC_Days_2026_LLM_code.html#another-task",
-    "href": "DSC_Days_2026_LLM_code.html#another-task",
+    "objectID": "DS_Days_2027_LLM_code.html#another-task",
+    "href": "DS_Days_2027_LLM_code.html#another-task",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Another task",
-    "text": "Another task\n\nSelect “Code” persona again and ask:\n\n\nChange the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts.\n\n\nGive Roo Code the permissions it needs",
+    "text": "Another task\n\nChange the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts. Run the program",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#lets-get-some-data",
-    "href": "DSC_Days_2026_LLM_code.html#lets-get-some-data",
+    "objectID": "DS_Days_2027_LLM_code.html#lets-get-more-ambitious",
+    "href": "DS_Days_2027_LLM_code.html#lets-get-more-ambitious",
+    "title": "LLM-powered Programming and Data Analysis",
+    "section": "Let’s get more ambitious",
+    "text": "Let’s get more ambitious\n\nCreate an interactive html page that allows me to choose between 1-5 dice and shows the distribution of the sum of 1000 dice throws\n\n\nOptional: ask for more dice, and a slider to select the number of throws",
+    "crumbs": [
+      "Slides"
+    ]
+  },
+  {
+    "objectID": "DS_Days_2027_LLM_code.html#lets-get-some-data",
+    "href": "DS_Days_2027_LLM_code.html#lets-get-some-data",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Let’s get some data",
     "text": "Let’s get some data\nWe will be using\n\nhttps://datahub.io/core/population\nhttps://datahub.io/core/gdp\nDownload and inspect the csv file https://github.com/datasets/population/blob/main/data/population.csv\n\nOR ask Roo Code if it can do that for you!",
@@ -230,8 +230,8 @@
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#tasks-population",
-    "href": "DSC_Days_2026_LLM_code.html#tasks-population",
+    "objectID": "DS_Days_2027_LLM_code.html#tasks-population",
+    "href": "DS_Days_2027_LLM_code.html#tasks-population",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Tasks: population",
     "text": "Tasks: population\n\nStart a new task\n\n\nAsk: What can you tell me about the file population.csv?\n\n\nCode: Plot the population size of Norway for all years present in the dataset\n\n\nCode: Plot the population size of the Nordic countries for all years present in the dataset together in one plot",
@@ -240,8 +240,8 @@
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#tasks-gdp-and-combining-datasets",
-    "href": "DSC_Days_2026_LLM_code.html#tasks-gdp-and-combining-datasets",
+    "objectID": "DS_Days_2027_LLM_code.html#tasks-gdp-and-combining-datasets",
+    "href": "DS_Days_2027_LLM_code.html#tasks-gdp-and-combining-datasets",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Tasks: GDP, and combining datasets",
     "text": "Tasks: GDP, and combining datasets\n\nCode: Plot the GDP of the Nordic countries together in one plot for all years present in the dataset from https://github.com/datasets/gdp/blob/main/data/gdp.csv\n\n\nSee if you can create a new csv file combining population size and gdp for Norway, using these files to start with\nhttps://github.com/datasets/gdp/blob/main/data/gdp.csv\nhttps://github.com/datasets/population/blob/main/data/population.csv",
@@ -250,8 +250,8 @@
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#try-on-your-own-data",
-    "href": "DSC_Days_2026_LLM_code.html#try-on-your-own-data",
+    "objectID": "DS_Days_2027_LLM_code.html#try-on-your-own-data",
+    "href": "DS_Days_2027_LLM_code.html#try-on-your-own-data",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Try on your own data",
     "text": "Try on your own data\n\nUse excel files, or csv files, or …\nNeed a datafile? Try Kaggle\n\nhttps://www.kaggle.com/datasets?sort=votes&fileType=csv",
@@ -260,53 +260,243 @@
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#why-use-this-setup",
-    "href": "DSC_Days_2026_LLM_code.html#why-use-this-setup",
+    "objectID": "DS_Days_2027_LLM_code.html#things-to-try",
+    "href": "DS_Days_2027_LLM_code.html#things-to-try",
+    "title": "LLM-powered Programming and Data Analysis",
+    "section": "Things to try",
+    "text": "Things to try\n\nGive OpenCode your CV\n\nHave it find (and add) any missing papers\nCreate a webpage for you with interactive elements",
+    "crumbs": [
+      "Slides"
+    ]
+  },
+  {
+    "objectID": "DS_Days_2027_LLM_code.html#other-things-to-try",
+    "href": "DS_Days_2027_LLM_code.html#other-things-to-try",
+    "title": "LLM-powered Programming and Data Analysis",
+    "section": "Other things to try",
+    "text": "Other things to try\n\nHave OpenCode help you to add other models from GPT UiO\n\nFor example GPT 6 Luna and GPT 6.1 Terra\nOr GLM-5.3, a better openwieght model than Kimi-K2.6, but without vision modality, meaning it cannot process images (or check the graphs it creates)\nOr a model for red data if you could use that, selecting GLM 5.3 is recommended",
+    "crumbs": [
+      "Slides"
+    ]
+  },
+  {
+    "objectID": "DS_Days_2027_LLM_code.html#why-use-this-setup",
+    "href": "DS_Days_2027_LLM_code.html#why-use-this-setup",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Why use this setup?",
-    "text": "Why use this setup?\n\nYellow data\nLatest models, often available earlier than through gpt.uio.no",
+    "text": "Why use this setup?\n\nYellow data\nOpen source\nVery similar to working with commercial apps",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#ethical-considerations",
-    "href": "DSC_Days_2026_LLM_code.html#ethical-considerations",
+    "objectID": "DS_Days_2027_LLM_code.html#ethical-considerations",
+    "href": "DS_Days_2027_LLM_code.html#ethical-considerations",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Ethical considerations",
-    "text": "Ethical considerations\n\n\nWhere does the code come from?\nWho pays for this?\nEnvironmental footprint?",
+    "text": "Ethical considerations\n\nWhere does the code come from?\nWho pays for this?\nEnvironmental footprint?",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#how-to-get-access-to-uios-azure-resources",
-    "href": "DSC_Days_2026_LLM_code.html#how-to-get-access-to-uios-azure-resources",
+    "objectID": "DS_Days_2027_LLM_code.html#how-to-get-access-to-uios-llm-resources",
+    "href": "DS_Days_2027_LLM_code.html#how-to-get-access-to-uios-llm-resources",
     "title": "LLM-powered Programming and Data Analysis",
-    "section": "How to get access to UiO’s Azure resources",
-    "text": "How to get access to UiO’s Azure resources\n\nhttps://www-int.uio.no/tjenester/it/ki/gpt-uio/bestill-api/api.html\nSetup fee: 800 kr\nTakes a few working days to set up\nBilling starts when usage &gt; 500 NOK (per month? per year?)",
+    "section": "How to get access to UiO’s LLM resources",
+    "text": "How to get access to UiO’s LLM resources\nFIXME",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#local-models",
-    "href": "DSC_Days_2026_LLM_code.html#local-models",
+    "objectID": "DS_Days_2027_LLM_code.html#local-models",
+    "href": "DS_Days_2027_LLM_code.html#local-models",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Local models?",
-    "text": "Local models?\n\nOften not good enough\nRecommend using Ollama and the biggest model optimized for coding that your machine can handle\n\nollama.com\ndocs.roocode.com/providers/ollama\n\nSoon: API access to local models provided by UiO/NTNU",
+    "text": "Local models?\n\nOften not good enough\nRecommend using Ollama and the biggest model optimized for coding that your machine can handle\n\nollama.com",
     "crumbs": [
       "Slides"
     ]
   },
   {
-    "objectID": "DSC_Days_2026_LLM_code.html#evaluation",
-    "href": "DSC_Days_2026_LLM_code.html#evaluation",
+    "objectID": "DS_Days_2027_LLM_code.html#evaluation",
+    "href": "DS_Days_2027_LLM_code.html#evaluation",
     "title": "LLM-powered Programming and Data Analysis",
     "section": "Evaluation",
-    "text": "Evaluation\n\nhttps://nettskjema.no/a/dsdays2026",
+    "text": "Evaluation\n\nhttps://nettskjema.no/a/684660",
     "crumbs": [
       "Slides"
+    ]
+  },
+  {
+    "objectID": "tutorial.html",
+    "href": "tutorial.html",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "",
+    "text": "Recent Python 3 versions should work\nThe latest R version should work\n\n\nOpenCode: choose between\n\nDesktop app (use this if the other things are unfamiliar to you)\nTerminal UI (TUI)\nCommandline Interface (CLI, opencode command)\nVisual Studio Code Extension for OpenCode",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#installation-instructions",
+    "href": "tutorial.html#installation-instructions",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "",
+    "text": "Recent Python 3 versions should work\nThe latest R version should work\n\n\nOpenCode: choose between\n\nDesktop app (use this if the other things are unfamiliar to you)\nTerminal UI (TUI)\nCommandline Interface (CLI, opencode command)\nVisual Studio Code Extension for OpenCode",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#option-1-opencode-desktop-app",
+    "href": "tutorial.html#option-1-opencode-desktop-app",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Option 1: OpenCode Desktop App",
+    "text": "Option 1: OpenCode Desktop App\n\nUiO users\n\nMac: Managed Software Center\nWindows: Company Portal/Firmaportalen\n\n\n\nNon-UiO users, requires admin rights\n\nDownload the installer from the official OpenCode page:\n\nMac: choose Apple silicon or Intel.\nWindows: normally choose x64; choose ARM64 only for an ARM-based PC.",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#option-2-and-3-opencode-terminal-ui-tui-and-cli",
+    "href": "tutorial.html#option-2-and-3-opencode-terminal-ui-tui-and-cli",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Option 2 and 3: OpenCode Terminal UI (TUI) and CLI",
+    "text": "Option 2 and 3: OpenCode Terminal UI (TUI) and CLI\n\nRequires admin rights\n\nFollow instructions at https://opencode.ai/terminal",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#option-4-visual-studio-code",
+    "href": "tutorial.html#option-4-visual-studio-code",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Option 4: Visual Studio Code",
+    "text": "Option 4: Visual Studio Code\n\nRequires the OpenCode CLI installed (Option 2/3)\nInstall the opencode VS Code Extension\n\nhttps://open-code.ai/en/docs/ide",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#configuring-opencode",
+    "href": "tutorial.html#configuring-opencode",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Configuring OpenCode",
+    "text": "Configuring OpenCode\nThe following applies to all OpenCode installations (desktop app, TUI, CLI or VS Code extension).\n\nMac\nThe final location should be:\n~/.config/opencode/opencode.json\n\nOpen Finder.\nPress Cmd+Shift+G.\nEnter ~/.config.\nCreate an opencode folder if necessary.\nCreate a file called opencode.json into it, see below for its content.\n\n\n\nWindows\nThe final location should be:\n%USERPROFILE%\\.config\\opencode\\opencode.json\n\nOpen File Explorer.\nEnter %USERPROFILE% in the address bar.\nCreate a .config folder, then an opencode folder inside it.\nCreate a file called opencode.json into it, see below for its content.\n\nKeep the filename exactly opencode.json, not opencode.json.txt.\n\n\n\n\n\n\nImportant\n\n\n\nDo NOT add the actual API key in the file! The file only tells OpenCode the name of the environment variable to look for.\n\n\n\nUse this configuration with two yellow models:\n\n{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"providers\": {\n    \"uio-gpt-yellow\": {\n      \"name\": \"UiO GPT — yellow\",\n      \"package\": \"@opencode/ai/providers/openai-compatible\",\n      \"settings\": {\n        \"baseURL\": \"https://gpt.uio.no/api/v1\"\n      },\n      \"models\": {\n        \"kimi-k2-6\": {\n          \"name\": \"UiO — Kimi K2.6\",\n          \"modelID\": \"moonshotai/Kimi-K2.6\"\n        },\n        \"gpt-6-1-sol\": {\n          \"name\": \"UiO — GPT 6.1 Sol\",\n          \"modelID\": \"gpt-6.1-sol\",\n          \"package\": \"@opencode/ai/providers/openai-compatible/responses\"\n        }\n      }\n    }\n  },\n  \"model\": \"uio-gpt-yellow/gpt-6.1-sol\"\n}",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#connecting-to-the-gpt-uio-api",
+    "href": "tutorial.html#connecting-to-the-gpt-uio-api",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Connecting to the GPT UiO API",
+    "text": "Connecting to the GPT UiO API\n\nFind your API keys\n\nLog in to gpt.uio.no\n\nOpen a new chat if needed\nClick on your username\nClick on ‘My API keys’\nCreate key for yellow data\nKeys for red data and green data are optional\n\n\n\n\n\n\nConnect to UiO GPT\n\nStart a new session in OpenCode Desktop.\nType /connect and select the matching command.\nChoose UiO GPT — yellow.\nPaste your own UiO yellow API key and complete the connection.\nSelect GPT-6.1-Sol (or Kimi-K2.6) and send a test message.",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#which-models-do-we-use",
+    "href": "tutorial.html#which-models-do-we-use",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Which models do we use",
+    "text": "Which models do we use\n\nGPT-6.1 Sol and/or Kimi-K2.6, because they are fast, and more than good enough for this workshop\nIf we have time, we may try other models",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#exploring-opencode",
+    "href": "tutorial.html#exploring-opencode",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Exploring OpenCode",
+    "text": "Exploring OpenCode\n\nCreate a new project, choose an empty folder on your laptop you create for this workshop\nAsk:\n\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nThen ask OpenCode to run it for you.\nNow ask:\n\nWhat is the expected frequency?",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#another-task",
+    "href": "tutorial.html#another-task",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Another task",
+    "text": "Another task\n\nChange the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts. Run the program",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#lets-get-more-ambitious",
+    "href": "tutorial.html#lets-get-more-ambitious",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Let’s get more ambitious",
+    "text": "Let’s get more ambitious\n\nCreate an interactive html page that allows me to choose between 1-5 dice and shows the distribution of the sum of 1000 dice throws\n\n\nOptional: ask for more dice, and a slider to select the number of throws",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#lets-get-some-data",
+    "href": "tutorial.html#lets-get-some-data",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Let’s get some data",
+    "text": "Let’s get some data\nWe will be using\n\nhttps://datahub.io/core/population\nhttps://datahub.io/core/gdp\nDownload and inspect the csv file https://github.com/datasets/population/blob/main/data/population.csv\n\nOR ask Roo Code if it can do that for you!",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#tasks-population",
+    "href": "tutorial.html#tasks-population",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Tasks: population",
+    "text": "Tasks: population\n\nStart a new task\n\n\nAsk: What can you tell me about the file population.csv?\n\n\nCode: Plot the population size of Norway for all years present in the dataset\n\n\nCode: Plot the population size of the Nordic countries for all years present in the dataset together in one plot",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#tasks-gdp-and-combining-datasets",
+    "href": "tutorial.html#tasks-gdp-and-combining-datasets",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Tasks: GDP, and combining datasets",
+    "text": "Tasks: GDP, and combining datasets\n\nCode: Plot the GDP of the Nordic countries together in one plot for all years present in the dataset from https://github.com/datasets/gdp/blob/main/data/gdp.csv\n\n\nSee if you can create a new csv file combining population size and gdp for Norway, using these files to start with\nhttps://github.com/datasets/gdp/blob/main/data/gdp.csv\nhttps://github.com/datasets/population/blob/main/data/population.csv",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#try-on-your-own-data",
+    "href": "tutorial.html#try-on-your-own-data",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Try on your own data",
+    "text": "Try on your own data\n\nUse excel files, or csv files, or …\nNeed a datafile? Try Kaggle\n\nhttps://www.kaggle.com/datasets?sort=votes&fileType=csv",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#things-to-try",
+    "href": "tutorial.html#things-to-try",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Things to try",
+    "text": "Things to try\n\nGive OpenCode your CV\n\nHave it find (and add) any missing papers\nCreate a webpage for you with interactive elements",
+    "crumbs": [
+      "Tutorial"
+    ]
+  },
+  {
+    "objectID": "tutorial.html#other-things-to-try",
+    "href": "tutorial.html#other-things-to-try",
+    "title": "DSDays 2027: LLM-powered Programming and Data Analysis",
+    "section": "Other things to try",
+    "text": "Other things to try\n\nHave OpenCode help you to add other models from GPT UiO\n\nFor example GPT 6 Luna and GPT 6.1 Terra\nOr GLM-5.3, a better openwieght model than Kimi-K2.6, but without vision modality, meaning it cannot process images (or check the graphs it creates)\nOr a model for red data if you could use that, selecting GLM 5.3 is recommended",
+    "crumbs": [
+      "Tutorial"
     ]
   },
   {
@@ -317,146 +507,6 @@
     "text": "Materials for the Digital Scholarship Days 2026 workshop LLM-powered Programming and Data Analysis.",
     "crumbs": [
       "Home"
-    ]
-  },
-  {
-    "objectID": "tutorial.html",
-    "href": "tutorial.html",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "",
-    "text": "Python 3.11 works\nPython 3.14 should work\nThe latest R version should work\n\nIt is highly recommended to use an environment for Python.\nChoose between\n\nconda\npython virtual environment",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#installation-instructions",
-    "href": "tutorial.html#installation-instructions",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "",
-    "text": "Python 3.11 works\nPython 3.14 should work\nThe latest R version should work\n\nIt is highly recommended to use an environment for Python.\nChoose between\n\nconda\npython virtual environment",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#installation-using-conda",
-    "href": "tutorial.html#installation-using-conda",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Installation using conda",
-    "text": "Installation using conda\nconda create --name dsdays python=3.11\nconda activate dsdays",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#installation-using-python-virtual-env",
-    "href": "tutorial.html#installation-using-python-virtual-env",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Installation using python virtual env",
-    "text": "Installation using python virtual env\npython -m venv /path/to/workshop_folder\nsource /path/to/workshop_folder",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#visual-studio-code",
-    "href": "tutorial.html#visual-studio-code",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Visual Studio Code",
-    "text": "Visual Studio Code\n\nInstall the extension “Roo Code” (not “Nightly”)\n\nhttps://docs.roocode.com\n\n\n\nConnecting to an LLM\n\nWe will provide one\nFeel free to use your own subscription instead\n\nClaude, Claude Sonnet 4.5 is recoomended by Roo Code\nOpen AI, GPT-5 Codex should be OK\nGoogle, Gemini 3 Pro is best but 3 Flash should be fine too\n\n\nSee docs.roocode.com/providers/ for instructions\n\n\nConnecting to UiO’s Azure API to models\n\nClick on the Roo Code icon (the Kangeroo) in the left sidebar\nChoose “use another provider” \nSelect Provider: Choose “OpenAI Compatible”\nUse the Base URL and API Key provided\nModel: Type dsdays26 in the search box, click on “Use custom: dsdays26”\nSelect “Use Azure”\nClick “Get Started”\n\n\n\nConnecting to UiO’s Azure API to models\n\nTest the setup:\n\nUnder the message box, choose “Ask”\nType “Just saying Hi”\nYou should see “Task Completed”\n\n\nRoo Code will ask for permission to create a new file.\n\n\nWhich model do we use\n\nGPT-4.1, because it is fast (and cheap), and more than good enough for this workshop\nIf we have time, we may try a more advanced model\n\n\n\nWorking directory\n\nChoose a folder to work and open VS Code there (or use “File” –&gt; “Open Folder”)",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#our-first-task---chatbot",
-    "href": "tutorial.html#our-first-task---chatbot",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Our first task - Chatbot",
-    "text": "Our first task - Chatbot\nGo to gpt.uio.no, select GPT 5 and ask the following question\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nCopy the program into VS Code and run it\n\nthrough the terminal (built-in or external)\nthrough VS Code\nremember to activate the environment you set up",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#our-first-task---roo-code",
-    "href": "tutorial.html#our-first-task---roo-code",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Our first task - Roo code",
-    "text": "Our first task - Roo code\n\nUnder the message box, choose “Code”\n\nAsk:\n\nWrite a Python program that casts a die 1000 times and determines the frequency of sixes\n\nRoo Code will ask for permission to create a new file.\nThen ask Roo Code to run it for you.\nNow select “Ask” persona and ask:\n\nWhat is the expected frequency?",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#optional-put-the-folder-under-version-control",
-    "href": "tutorial.html#optional-put-the-folder-under-version-control",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Optional: put the folder under version control",
-    "text": "Optional: put the folder under version control\n\nAdd and commit the script file",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#another-task",
-    "href": "tutorial.html#another-task",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Another task",
-    "text": "Another task\n\nSelect “Code” persona again and ask:\n\n\nChange the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts.\n\n\nGive Roo Code the permissions it needs",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#lets-get-some-data",
-    "href": "tutorial.html#lets-get-some-data",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Let’s get some data",
-    "text": "Let’s get some data\nWe will be using\n\nhttps://datahub.io/core/population\nhttps://datahub.io/core/gdp\nDownload and inspect the csv file https://github.com/datasets/population/blob/main/data/population.csv\n\nOR ask Roo Code if it can do that for you!",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#tasks-population",
-    "href": "tutorial.html#tasks-population",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Tasks: population",
-    "text": "Tasks: population\n\nStart a new task\n\n\nAsk: What can you tell me about the file population.csv?\n\n\nCode: Plot the population size of Norway for all years present in the dataset\n\n\nCode: Plot the population size of the Nordic countries for all years present in the dataset together in one plot",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#tasks-gdp-and-combining-datasets",
-    "href": "tutorial.html#tasks-gdp-and-combining-datasets",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Tasks: GDP, and combining datasets",
-    "text": "Tasks: GDP, and combining datasets\n\nCode: Plot the GDP of the Nordic countries together in one plot for all years present in the dataset from https://github.com/datasets/gdp/blob/main/data/gdp.csv\n\n\nSee if you can create a new csv file combining population size and gdp for Norway, using these files to start with\nhttps://github.com/datasets/gdp/blob/main/data/gdp.csv\nhttps://github.com/datasets/population/blob/main/data/population.csv",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "tutorial.html#try-on-your-own-data",
-    "href": "tutorial.html#try-on-your-own-data",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "Try on your own data",
-    "text": "Try on your own data\n\nUse excel files, or csv files, or …\nNeed a datafile? Try Kaggle\n\nhttps://www.kaggle.com/datasets?sort=votes&fileType=csv",
-    "crumbs": [
-      "Tutorial"
-    ]
-  },
-  {
-    "objectID": "pre-workshop.html",
-    "href": "pre-workshop.html",
-    "title": "DSDays 2026: LLM-powered Programming and Data Analysis",
-    "section": "",
-    "text": "From the prerequisities for this workshop:\n\nExperience with Python programming or a similar programming language.\nExperience with using Visual Studio Code for working with code.\nA laptop with administrator access.\n\nThis means that at a minimum, before coming to the workshop, you should have\n\ninstalled Visual Studio Code on your laptop\nhave administrator rights, if necessary temporary for the duration of the workshop (ask your local IT folks)\ninstalled Python or a similar programming language (for example, R should be fine too)\n\nFurther notes:\n\nWe may at the end work with models that run locally on your laptop, for this a more recent laptop with a good GPU is preferred.\nKnowing the basics of version control is a benefit.\nKnowing the basics of LLMs and their usage is a benefit but not an absolute requirement.",
-    "crumbs": [
-      "Pre-workshop instructions"
     ]
   }
 ]
