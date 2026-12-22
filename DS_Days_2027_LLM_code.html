@@ -244,6 +244,15 @@
 </ul>
 </div>
 </section>
+<section id="why-opencode" class="slide level2">
+<h2>Why OpenCode</h2>
+<ul>
+<li>Open source</li>
+<li>Can use many providers</li>
+<li>Powerful, yet simple to learn</li>
+<li>Provides a model for the commercial apps</li>
+</ul>
+</section>
 <section id="about-this-workshop" class="slide level2">
 <h2>About this workshop</h2>
 <h3 id="connect-opencode-gpt-uio-api">Connect OpenCode GPT UiO API</h3>
@@ -262,7 +271,7 @@
 <p>The goals</p>
 <ul>
 <li>Work wih OpenCode with models made available through the GPT UiO API</li>
-<li>chat, manage files and folders, run data analysis workflows</li>
+<li>Chat, manage files and folders, run data analysis workflows</li>
 <li>Create ‘Artifacts’</li>
 <li>Use an LLM connected through Visual Studio Code to write computer code and execute it</li>
 <li>Know the benefits of efficiently prompting the LLM, and the iterative process to obtain a functioning program</li>
@@ -341,6 +350,9 @@
 <section id="configuring-opencode" class="slide level2">
 <h2>Configuring OpenCode</h2>
 <p>The following applies to all OpenCode installations (desktop app, TUI, CLI or VS Code extension).</p>
+</section>
+<section id="configuring-opencode-1" class="slide level2">
+<h2>Configuring OpenCode</h2>
 <h3 id="mac">Mac</h3>
 <p>The final location should be:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a aria-label="1"></a><span class="ex">~/.config/opencode/opencode.json</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -351,8 +363,21 @@
 <li>Create an <code>opencode</code> folder if necessary.</li>
 <li>Create a file called <code>opencode.json</code> into it, see below for its content.</li>
 </ol>
+<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Important</strong></p>
+</div>
+<div class="callout-content">
+<p><strong>Keep the filename exactly <code>opencode.json</code>, not <code>opencode.json.txt</code>.</strong></p>
+</div>
+</div>
+</div>
 </section>
-<section id="configuring-opencode-1" class="slide level2">
+<section id="configuring-opencode-2" class="slide level2">
 <h2>Configuring OpenCode</h2>
 <h3 id="windows">Windows</h3>
 <p>The final location should be:</p>
@@ -363,7 +388,6 @@
 <li>Create a <code>.config</code> folder, then an <code>opencode</code> folder inside it.</li>
 <li>Create a file called <code>opencode.json</code> into it, see below for its content.</li>
 </ol>
-<p><strong>Keep the filename exactly <code>opencode.json</code>, not <code>opencode.json.txt</code>.</strong></p>
 <div class="callout callout-important callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -373,10 +397,13 @@
 <p><strong>Important</strong></p>
 </div>
 <div class="callout-content">
-<p>Do <strong>NOT</strong> add the actual API key in the file! The file only tells OpenCode the name of the environment variable to look for.</p>
+<p><strong>Keep the filename exactly <code>opencode.json</code>, not <code>opencode.json.txt</code>.</strong></p>
 </div>
 </div>
 </div>
+</section>
+<section id="configuring-opencode-3" class="slide level2">
+<h2>Configuring OpenCode</h2>
 <ul>
 <li>Use this configuration with two yellow models:</li>
 </ul>
@@ -470,6 +497,7 @@ echo $env:GPT_UIO_YELLOW_KEY
 <li>Paste your own UiO yellow API key and complete the connection.</li>
 <li>Select GPT-6.1-Sol (or Kimi-K2.6) and send a test message.</li>
 </ol>
+<p>OpenCode stores API keys in <code>~/.local/share/opencode/opencode.db</code> (Mac) or <code>%USERPROFILE%\.local\share\opencode\opencode.db</code> (Windows).</p>
 </section>
 <section id="which-models-do-we-use" class="slide level2">
 <h2>Which models do we use</h2>
@@ -502,8 +530,8 @@ echo $env:GPT_UIO_YELLOW_KEY
 <p>Change the program so that it casts two dice 1000 times and plots the distribution of the sum of the casts. Run the program</p>
 </blockquote>
 </section>
-<section id="lets-get-more-ambitious" class="slide level2">
-<h2>Let’s get more ambitious</h2>
+<section id="let-us-get-more-ambitious" class="slide level2">
+<h2>Let us get more ambitious</h2>
 <blockquote>
 <p>Create an interactive html page that allows me to choose between 1-5 dice and shows the distribution of the sum of 1000 dice throws</p>
 </blockquote>
@@ -511,43 +539,49 @@ echo $env:GPT_UIO_YELLOW_KEY
 <li>Optional: ask for more dice, and a slider to select the number of throws</li>
 </ul>
 </section>
-<section id="lets-get-some-data" class="slide level2">
-<h2>Let’s get some data</h2>
-<p>We will be using</p>
-<ul>
-<li><p><a href="https://datahub.io/core/population">https://datahub.io/core/population</a></p></li>
-<li><p><a href="https://datahub.io/core/gdp">https://datahub.io/core/gdp</a></p></li>
-<li><p>Download and inspect the csv file <a href="https://github.com/datasets/population/blob/main/data/population.csv" class="uri">https://github.com/datasets/population/blob/main/data/population.csv</a></p>
-<ul>
-<li>OR ask Roo Code if it can do that for you!</li>
-</ul></li>
-</ul>
-</section>
-<section id="tasks-population" class="slide level2">
-<h2>Tasks: population</h2>
-<ul>
-<li>Start a new task</li>
-</ul>
+<section id="let-us-do-some-science" class="slide level2">
+<h2>Let us do some science</h2>
+<p>Project suggested by OpenCode with GPT-6.1-Sol</p>
+<p>Ask:</p>
 <blockquote>
-<p><code>Ask</code>: What can you tell me about the file population.csv?</p>
-</blockquote>
-<blockquote>
-<p><code>Code</code>: Plot the population size of Norway for all years present in the dataset</p>
-</blockquote>
-<blockquote>
-<p><code>Code</code>: Plot the population size of the Nordic countries for all years present in the dataset together in one plot</p>
+<p>Write and run a Python program that downloads daily precipitation totals and mean temperatures for Oslo and Bergen for 2025 from the Open-Meteo historical weather API. Cache the responses locally. Check for missing dates and values, and report the units. Compare total precipitation, days with at least 1 mm precipitation, and monthly mean temperature. Create clear plots and a short summary based on the calculated results.</p>
 </blockquote>
 </section>
-<section id="tasks-gdp-and-combining-datasets" class="slide level2">
-<h2>Tasks: GDP, and combining datasets</h2>
+<section id="let-us-do-some-science-1" class="slide level2">
+<h2>Let us do some science</h2>
+<p>Ask:</p>
 <blockquote>
-<p><code>Code</code>: Plot the GDP of the Nordic countries together in one plot for all years present in the dataset from <a href="https://github.com/datasets/gdp/blob/main/data/gdp.csv" class="uri">https://github.com/datasets/gdp/blob/main/data/gdp.csv</a></p>
+<p>Create an interactive HTML report where I can change the threshold defining a wet day, and see how the comparison changes. Include the data source and explain that these are reanalysis estimates rather than direct weather-station measurements.</p>
 </blockquote>
+</section>
+<section id="let-us-do-some-science-2" class="slide level2">
+<h2>Let us do some science</h2>
+<p>Ask:</p>
+<blockquote>
+<p>Does “rainier” mean more precipitation, more wet days, or longer wet spells? Calculate the longest consecutive wet spell in each city. Can one year tell us which city has the wetter climate?</p>
+</blockquote>
+</section>
+<section id="tokens" class="slide level2">
+<h2>Tokens</h2>
 <ul>
-<li><p>See if you can create a new csv file combining population size and gdp for Norway, using these files to start with</p></li>
-<li><p><a href="https://github.com/datasets/gdp/blob/main/data/gdp.csv" class="uri">https://github.com/datasets/gdp/blob/main/data/gdp.csv</a></p></li>
-<li><p><a href="https://github.com/datasets/population/blob/main/data/population.csv" class="uri">https://github.com/datasets/population/blob/main/data/population.csv</a></p></li>
+<li>At the top of the session window, click on the circle with a number followed by <code>k</code> to see token usage</li>
+<li>Check token usage on gpt.uio.no</li>
 </ul>
+
+<img data-src="img/context.png" class="r-stretch"></section>
+<section id="another-thing-to-try" class="slide level2">
+<h2>Another thing to try</h2>
+<p>Another project suggested by OpenCode with GPT-6.1-Sol</p>
+<blockquote>
+<p>Download and cache the USGS CSV feed of magnitude 4.5+ earthquakes from the past 30 days. Write and run a Python program that checks missing values and duplicate event IDs, reports the actual date range, and plots daily earthquake counts and magnitude versus depth. Summarise the results without making earthquake predictions.</p>
+</blockquote>
+<blockquote>
+<p>Create an interactive HTML map with magnitude and depth filters. Clicking an earthquake should show its date, location, magnitude, and depth. Add a linked daily-count chart that updates when I change the filters.</p>
+</blockquote>
+<p>Optional scientific follow-up:</p>
+<blockquote>
+<p>Explain why this dataset cannot tell us whether earthquakes are becoming more frequent, and why the magnitude cutoff matters.</p>
+</blockquote>
 </section>
 <section id="try-on-your-own-data" class="slide level2">
 <h2>Try on your own data</h2>
@@ -557,11 +591,6 @@ echo $env:GPT_UIO_YELLOW_KEY
 <ul>
 <li><a href="https://www.kaggle.com/datasets?sort=votes&amp;fileType=csv">https://www.kaggle.com/datasets?sort=votes&amp;fileType=csv</a></li>
 </ul></li>
-</ul>
-</section>
-<section id="things-to-try" class="slide level2">
-<h2>Things to try</h2>
-<ul>
 <li>Give OpenCode your CV
 <ul>
 <li>Have it find (and add) any missing papers</li>
@@ -571,6 +600,13 @@ echo $env:GPT_UIO_YELLOW_KEY
 </section>
 <section id="other-things-to-try" class="slide level2">
 <h2>Other things to try</h2>
+<ul>
+<li>Ask it to generate a plot you saw in a paper with data from one of your projects</li>
+<li>Ask it to help you organise your files and folders</li>
+</ul>
+</section>
+<section id="using-other-models" class="slide level2">
+<h2>Using other models</h2>
 <ul>
 <li>Have OpenCode help you to add other models from GPT UiO
 <ul>
@@ -585,8 +621,36 @@ echo $env:GPT_UIO_YELLOW_KEY
 <h2>Why use this setup?</h2>
 <ul>
 <li>Yellow data</li>
+<li>Red data</li>
 <li>Open source</li>
 <li>Very similar to working with commercial apps</li>
+</ul>
+</section>
+<section id="skills" class="slide level2">
+<h2>Skills</h2>
+<ul>
+<li>Ask OpenCode to create a skill when you want to resue something you have figured out with it</li>
+<li>Examples
+<ul>
+<li>What you want yout plots to look like</li>
+<li>Code conventions</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li>Skills are stored in <code>.config/opencode/skills/&lt;skill-id&gt;/SKILL.md</code></li>
+<li>Skills can be shared and found online also
+<ul>
+<li>Add them to the same folder</li>
+<li>Or ask OpenCode to get them for you</li>
+</ul></li>
+</ul>
+</div>
+</section>
+<section id="how-to-get-unstuck" class="slide level2">
+<h2>How to get unstuck</h2>
+<ul>
+<li>Ask OpenCode!</li>
 </ul>
 </section>
 <section id="ethical-considerations" class="slide level2">
@@ -599,7 +663,25 @@ echo $env:GPT_UIO_YELLOW_KEY
 </section>
 <section id="how-to-get-access-to-uios-llm-resources" class="slide level2">
 <h2>How to get access to UiO’s LLM resources</h2>
-<p>FIXME</p>
+<ul>
+<li><a href="https://www.uio.no/english/services/it/ai/gpt-uio/help/api/order-access-gpt-uio-api.html">Order access to the GPT UiO API</a>
+<ul>
+<li>Free models with a monthly token budget
+<ul>
+<li>OpenAI, Mistral,</li>
+<li>Norwegian models</li>
+<li>Chinese open wieght models</li>
+<li>Able to use with Red data</li>
+<li>We used these today</li>
+</ul></li>
+<li>Paid models with a monthly budget
+<ul>
+<li>Budget 500 - 10,000 NOK/month</li>
+<li>Claude from Anthropic</li>
+<li>More coming</li>
+</ul></li>
+</ul></li>
+</ul>
 </section>
 <section id="local-models" class="slide level2">
 <h2>Local models?</h2>
@@ -903,7 +985,7 @@ echo $env:GPT_UIO_YELLOW_KEY
         }
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
-            var filterRegex = new RegExp('/' + window.location.host + '/');
+            var filterRegex = new RegExp("https:\/\/lexnederbragt\.github\.io\/2027_DSDays\/");
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
