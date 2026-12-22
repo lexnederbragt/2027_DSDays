@@ -7,8 +7,6 @@ website:
     contents:
       - href: index.qmd
         text: Home
-      - href: pre-workshop.qmd
-        text: Pre-workshop instructions
       - href: DS_Days_2027_LLM_code.qmd
         text: "Slides"
         target: _blank

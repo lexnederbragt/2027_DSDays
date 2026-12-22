@@ -48,6 +48,13 @@ format:
 * OpenCode, open source software
 :::
 
+## Why OpenCode
+
+* Open source
+* Can use many providers
+* Powerful, yet simple to learn
+* Provides a model for the commercial apps
+
 ## About this workshop
 
 ### Connect OpenCode GPT UiO API
@@ -63,7 +70,7 @@ format:
 The goals
 
 * Work wih OpenCode with models made available through the GPT UiO API
-* chat, manage files and folders, run data analysis workflows
+* Chat, manage files and folders, run data analysis workflows
 * Create 'Artifacts'
 * Use an LLM connected through Visual Studio Code to write computer code and execute it
 * Know the benefits of efficiently prompting the LLM, and the iterative process to obtain a functioning program
@@ -79,7 +86,6 @@ The goals
 
 ## Caveats
 
-
 ::: {.incremental}
 * Installation may be problematic for some
 * The workshop may run smooth - or not
@@ -93,8 +99,31 @@ The goals
 ## Why use this setup?
 
 * Yellow data
+* Red data 
 * Open source
 * Very similar to working with commercial apps
+
+## Skills
+
+* Ask OpenCode to create a skill when you want to resue something
+  you have figured out with it
+* Examples
+  * What you want yout plots to look like
+  * Code conventions
+
+
+::: {.fragment}
+* Skills are stored in `.config/opencode/skills/<skill-id>/SKILL.md`
+* Skills can be shared and found online also
+  * Add them to the same folder
+  * Or ask OpenCode to get them for you
+:::
+
+## How to get unstuck
+
+* Ask OpenCode!
+
+
 
 ## Ethical considerations
 
@@ -108,8 +137,17 @@ The goals
 
 ## How to get access to UiO's LLM resources
 
-FIXME
-
+* [Order access to the GPT UiO API](https://www.uio.no/english/services/it/ai/gpt-uio/help/api/order-access-gpt-uio-api.html)
+  * Free models with a monthly token budget
+    * OpenAI, Mistral, 
+    * Norwegian models
+    * Chinese open wieght models
+    * Able to use with Red data
+    * We used these today
+  * Paid models with a monthly budget
+    * Budget 500 - 10,000 NOK/month
+    * Claude from Anthropic
+    * More coming
 
 ## Local models?
 
@@ -119,7 +157,6 @@ FIXME
   * ollama.com
 
 ## Evaluation
-
 
 ![](DSDays27-evaluation-QRcode.png){fig-align="center"}
 
